@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+boto3>=1.26.0
+git+https://github.com/openai/whisper.git
+torchaudio
+numpy
+scipy
+pydub
+python-multipart
+requests
